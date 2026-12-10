@@ -1,4 +1,4 @@
-# Hey, I'm Issa!👋🏾
+<h1 align="center">Hey, I'm Issa! 👋🏾</h1>
 
 ## About me✨
 I'm Issagha Diallo, a software engineering student at ÉTS in Montréal, QC. 
@@ -10,7 +10,7 @@ I'm currently growing my portfolio and looking for opportunities to apply my ski
 
 
 
-### Socials
+### Contact me
 
 <p align="left"> <a href="https://www.linkedin.com/in/issagha-diallo" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a>
 &nbsp;
