@@ -14,9 +14,8 @@ I'm currently growing my portfolio and looking for opportunities to apply my ski
 
 <p align="left"> <a href="https://www.linkedin.com/in/issagha-diallo" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a>
 &nbsp;
-  <a href="mailto:your.email@example.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gmail.svg" width="32" height="32" alt="Email" title="Email" />
-  </a>
+<a href="mailto:your.email@example.com" target="_blank" rel="noreferrer">
+<img src="https://img.icons8.com/color/48/microsoft-outlook-2019--v2.png" width="32" height="32" alt="Email" title="Email" />  </a>
 </p>
 </p>
 <p align="left">
